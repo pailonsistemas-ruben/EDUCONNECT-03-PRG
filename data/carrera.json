@@ -1,0 +1,467 @@
+{
+  "academia": {
+    "nombre": "EduConnectRubén",
+    "nombreCompleto": "Academia Educativa «EduConnectRubén»",
+    "autor": "Prof. Rubén Condori Lazo",
+    "pais": "Bolivia",
+    "edicion": "Edición Oficial 2026–2027",
+    "estandar": "v22.2",
+    "portalUrl": "https://educonnectruben-portal.netlify.app/#carreras",
+    "promptsAppUrl": "https://prompts-notebook-lm-p0zl.netlify.app/"
+  },
+  "carrera": {
+    "numero": "03",
+    "codigo": "PRG",
+    "nombre": "Programación, Web y Apps Móviles",
+    "emoji": "👨‍💻",
+    "enfoque": "Lógica de programación, HTML/CSS/JS, bases de datos, backend sencillo, tiendas online y aplicaciones móviles prácticas.",
+    "salida": "Sitios web, landing pages, tiendas con pedido por WhatsApp, sistemas web y apps freelance.",
+    "nota": "Buenas prácticas de seguridad web y gestión responsable de credenciales.",
+    "completados": 5,
+    "totalModulos": 20,
+    "driveUrl": "https://drive.google.com/drive/folders/1b44WQdM1ex8lNoQGoXxBg86HN3FaChEx",
+    "mallaPdf": "https://drive.google.com/file/d/1oqJ0Mv_7bqKxPH97bv0O0mkrpowgj9AC/view",
+    "mallaDoc": "https://docs.google.com/document/d/1L6Lf6K2oDArmeBzo1IMVgnZJI2PyX0Sz07Vyu1Iw1xQ/edit",
+    "area": {
+      "id": "A",
+      "titulo": "Área A",
+      "nombre": "Tecnología y Sistemas",
+      "color": "#1A56C4",
+      "dark": "#0F357D",
+      "soft": "rgba(26, 86, 196, 0.14)",
+      "border": "rgba(96, 165, 250, 0.42)",
+      "glow": "#60A5FA",
+      "emoji": "💻"
+    }
+  },
+  "semestres": [
+    {
+      "numero": 1,
+      "titulo": "Semestre 1 — Nivel Técnico Básico",
+      "driveUrl": "https://drive.google.com/drive/folders/1tQYyDIQHIzMJKA5fubB_jMnHHBSak_78",
+      "modulos": [
+        {
+          "numero": 1,
+          "localNum": 1,
+          "semestre": 1,
+          "titulo": "Lógica de Programación",
+          "label": "Módulo 1: Lógica de Programación",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "COMPLETADO",
+          "notas": "03 - [PRG] S1 M1 (1M1V97G8Zkj5Nor9qW27uAMoaLotU0fLW · 14 arch. · v21.2)",
+          "driveUrl": "https://drive.google.com/drive/folders/1M1V97G8Zkj5Nor9qW27uAMoaLotU0fLW",
+          "temas": [
+            "PRG-S1-M1-T1: Cómo Pensar como Programador",
+            "PRG-S1-M1-T2: Variables, Tipos y Decisiones",
+            "PRG-S1-M1-T3: Bucles, Listas y Funciones",
+            "PRG-S1-M1-T4: Ejercicios Reales Paso a Paso"
+          ]
+        },
+        {
+          "numero": 2,
+          "localNum": 2,
+          "semestre": 1,
+          "titulo": "HTML5 y Estructura Web",
+          "label": "Módulo 2: HTML5 y Estructura Web",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "COMPLETADO",
+          "notas": "03 - [PRG] S1 M2 (1rYiWUif1zI2g34jxUj3h-c_5eaknRK6s · 14 arch. · v21.2)",
+          "driveUrl": "https://drive.google.com/drive/folders/1rYiWUif1zI2g34jxUj3h-c_5eaknRK6s",
+          "temas": [
+            "PRG-S1-M2-T1: Anatomía de una Página Web",
+            "PRG-S1-M2-T2: Textos, Enlaces, Imágenes y Listas",
+            "PRG-S1-M2-T3: Tablas y Formularios de Contacto",
+            "PRG-S1-M2-T4: Maquetar un Sitio Personal"
+          ]
+        },
+        {
+          "numero": 3,
+          "localNum": 3,
+          "semestre": 1,
+          "titulo": "CSS3 y Diseño Moderno",
+          "label": "Módulo 3: CSS3 y Diseño Moderno",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "COMPLETADO",
+          "notas": "03 - [PRG] S1 M3 (172eeVzClhca6B9PZueWgRr0L4Fguz7Ri · 14 arch. · v21.2)",
+          "driveUrl": "https://drive.google.com/drive/folders/172eeVzClhca6B9PZueWgRr0L4Fguz7Ri",
+          "temas": [
+            "PRG-S1-M3-T1: Colores, Tipografía y Cajas (Box)",
+            "PRG-S1-M3-T2: Flexbox y Grid Sin Complicaciones",
+            "PRG-S1-M3-T3: Diseño Responsive (Mobile-First)",
+            "PRG-S1-M3-T4: Estilizar un Portafolio Real"
+          ]
+        },
+        {
+          "numero": 4,
+          "localNum": 4,
+          "semestre": 1,
+          "titulo": "JavaScript Inicial",
+          "label": "Módulo 4: JavaScript Inicial",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "COMPLETADO",
+          "notas": "03 - [PRG] S1 M4 (1yOB_TW-T_UFcTvvIb4qoXPAf6-zHdDVo · 14 arch. · v21.2)",
+          "driveUrl": "https://drive.google.com/drive/folders/1yOB_TW-T_UFcTvvIb4qoXPAf6-zHdDVo",
+          "temas": [
+            "PRG-S1-M4-T1: Variables, Condicionales y Bucles",
+            "PRG-S1-M4-T2: Funciones y Manejo del DOM",
+            "PRG-S1-M4-T3: Eventos, Formularios y Validación",
+            "PRG-S1-M4-T4: Mini-App Interactiva en Vivo"
+          ]
+        },
+        {
+          "numero": 5,
+          "localNum": 5,
+          "semestre": 1,
+          "titulo": "Git y Proyecto Web",
+          "label": "Módulo 5: Git y Proyecto Web",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "COMPLETADO",
+          "notas": "03 - [PRG] S1 M5 (1Q_nWAA396dfYh6Axd05xWnunEnz_8kWf · 14 arch. · v21.2 · S1 OK)",
+          "driveUrl": "https://drive.google.com/drive/folders/1Q_nWAA396dfYh6Axd05xWnunEnz_8kWf",
+          "temas": [
+            "PRG-S1-M5-T1: Git Básico: Guardar Versiones",
+            "PRG-S1-M5-T2: Subir Proyectos a GitHub",
+            "PRG-S1-M5-T3: Publicar Web Gratis (Pages)",
+            "PRG-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Semestre 2 — Nivel Técnico Auxiliar",
+      "driveUrl": "https://drive.google.com/drive/folders/1IRNIZl2AxXGCPjUGqS8c9oYVG83JIPcZ",
+      "modulos": [
+        {
+          "numero": 6,
+          "localNum": 1,
+          "semestre": 2,
+          "titulo": "JavaScript Moderno",
+          "label": "Módulo 6: JavaScript Moderno",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1gVPNCPRMPDUWWcfATQvTj3sEmcrX5Orq",
+          "temas": [
+            "PRG-S2-M1-T1: Objetos, Arreglos y Métodos Clave",
+            "PRG-S2-M1-T2: Módulos, JSON y LocalStorage",
+            "PRG-S2-M1-T3: Promesas, Async/Await y Fetch",
+            "PRG-S2-M1-T4: Consumir una API Pública Real"
+          ]
+        },
+        {
+          "numero": 7,
+          "localNum": 2,
+          "semestre": 2,
+          "titulo": "Interfaces con Tailwind",
+          "label": "Módulo 7: Interfaces con Tailwind",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1H_PIfrEKzLO_E7qswBMfLgWuvvdVlEIf",
+          "temas": [
+            "PRG-S2-M2-T1: Utilidades de Espaciado y Color",
+            "PRG-S2-M2-T2: Tarjetas, Menús y Tablas Limpias",
+            "PRG-S2-M2-T3: Modo Oscuro y Estados Hover",
+            "PRG-S2-M2-T4: Landing Page Comercial en Horas"
+          ]
+        },
+        {
+          "numero": 8,
+          "localNum": 3,
+          "semestre": 2,
+          "titulo": "React desde Cero",
+          "label": "Módulo 8: React desde Cero",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/102N402j5dCc8O-tDokFW0tLPePdrYn1q",
+          "temas": [
+            "PRG-S2-M3-T1: Componentes y Props Reutilizables",
+            "PRG-S2-M3-T2: Estado (useState) y Formularios",
+            "PRG-S2-M3-T3: Efectos y Consumo de Datos",
+            "PRG-S2-M3-T4: Panel de Tareas Interactivo"
+          ]
+        },
+        {
+          "numero": 9,
+          "localNum": 4,
+          "semestre": 2,
+          "titulo": "Tiendas Web WhatsApp",
+          "label": "Módulo 9: Tiendas Web WhatsApp",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1Miewsjd1OEXnOe8-TfCS8E-jK7OFzZ3f",
+          "temas": [
+            "PRG-S2-M4-T1: Estructura de Catálogo y Filtros",
+            "PRG-S2-M4-T2: Carrito de Compras Local",
+            "PRG-S2-M4-T3: Checkout Directo a WhatsApp",
+            "PRG-S2-M4-T4: Publicar Tienda para Negocio Local"
+          ]
+        },
+        {
+          "numero": 10,
+          "localNum": 5,
+          "semestre": 2,
+          "titulo": "Proyecto Frontend",
+          "label": "Módulo 10: Proyecto Frontend",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1SUc_9gH3LDHdXMu0FwHJgnxL9HOFY7-2",
+          "temas": [
+            "PRG-S2-M5-T1: Pruebas en Celular y Escritorio",
+            "PRG-S2-M5-T2: SEO Básico y Velocidad de Carga",
+            "PRG-S2-M5-T3: Documentación y Traspaso",
+            "PRG-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Semestre 3 — Nivel Técnico Medio I",
+      "driveUrl": "https://drive.google.com/drive/folders/12CIYhdrASmibgxjEX4hELo05QwQm2brN",
+      "modulos": [
+        {
+          "numero": 11,
+          "localNum": 1,
+          "semestre": 3,
+          "titulo": "Backend con Node.js",
+          "label": "Módulo 11: Backend con Node.js",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/10RCQPT5b3T8_zZ6-W-HGb5Wm4fAcGVqL",
+          "temas": [
+            "PRG-S3-M1-T1: Cómo Funciona Cliente-Servidor",
+            "PRG-S3-M1-T2: Express: Rutas y Middlewares",
+            "PRG-S3-M1-T3: Validación y Manejo de Errores",
+            "PRG-S3-M1-T4: Variables de Entorno (.env)"
+          ]
+        },
+        {
+          "numero": 12,
+          "localNum": 2,
+          "semestre": 3,
+          "titulo": "Bases de Datos App",
+          "label": "Módulo 12: Bases de Datos App",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1Uhi7f3gWK_EC-VCzkcwKzJfRr0TYPgXA",
+          "temas": [
+            "PRG-S3-M2-T1: Diseño de Tablas para Apps",
+            "PRG-S3-M2-T2: CRUD Completo desde el Backend",
+            "PRG-S3-M2-T3: Relaciones y Consultas Seguras",
+            "PRG-S3-M2-T4: Migraciones y Respaldos Base"
+          ]
+        },
+        {
+          "numero": 13,
+          "localNum": 3,
+          "semestre": 3,
+          "titulo": "APIs REST y Pruebas",
+          "label": "Módulo 13: APIs REST y Pruebas",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1wxyUM0hDuumR1a7FxUU7ASS8F0xOhPxt",
+          "temas": [
+            "PRG-S3-M3-T1: Diseño REST y Códigos HTTP",
+            "PRG-S3-M3-T2: Paginación, Búsqueda y Filtros",
+            "PRG-S3-M3-T3: Pruebas de Endpoints (Postman)",
+            "PRG-S3-M3-T4: Integración Frontend + Backend"
+          ]
+        },
+        {
+          "numero": 14,
+          "localNum": 4,
+          "semestre": 3,
+          "titulo": "Login y Seguridad Web",
+          "label": "Módulo 14: Login y Seguridad Web",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1uym35jExcsH9A4MpsAbDUtIImy8ibPv-",
+          "temas": [
+            "PRG-S3-M4-T1: Registro, Hashing y Contraseñas",
+            "PRG-S3-M4-T2: Sesiones, JWT y Control de Roles",
+            "PRG-S3-M4-T3: Protección Contra Ataques Comunes",
+            "PRG-S3-M4-T4: Checklist de Seguridad Pre-Lanzar"
+          ]
+        },
+        {
+          "numero": 15,
+          "localNum": 5,
+          "semestre": 3,
+          "titulo": "Sistema Full-Stack",
+          "label": "Módulo 15: Sistema Full-Stack",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/17URTdHwftRLI7RsXHnk4GxZcQrAr8hk4",
+          "temas": [
+            "PRG-S3-M5-T1: Arquitectura de un Sistema Real",
+            "PRG-S3-M5-T2: Gestión de Pedidos o Citas",
+            "PRG-S3-M5-T3: Despliegue en la Nube",
+            "PRG-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Semestre 4 — Nivel Técnico Medio II",
+      "driveUrl": "https://drive.google.com/drive/folders/16jhz6N87mB3KfG8SJUpc0QbgHiATcsO_",
+      "modulos": [
+        {
+          "numero": 16,
+          "localNum": 1,
+          "semestre": 4,
+          "titulo": "Apps Móviles (Flutter)",
+          "label": "Módulo 16: Apps Móviles (Flutter)",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/15hK6BDFb55Sck5SglBp_uxlHgceS9L10",
+          "temas": [
+            "PRG-S4-M1-T1: Entorno y Primer Proyecto Móvil",
+            "PRG-S4-M1-T2: Widgets, Listas y Formularios",
+            "PRG-S4-M1-T3: Navegación y Tema de Marca",
+            "PRG-S4-M1-T4: Vista Previa en Celular Real"
+          ]
+        },
+        {
+          "numero": 17,
+          "localNum": 2,
+          "semestre": 4,
+          "titulo": "Apps Conectadas a API",
+          "label": "Módulo 17: Apps Conectadas a API",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/18HDmZYKlTmdu0wmKG8qzJTllqMn1ROPK",
+          "temas": [
+            "PRG-S4-M2-T1: Consumo REST desde el Teléfono",
+            "PRG-S4-M2-T2: Estado, Cargando y Errores",
+            "PRG-S4-M2-T3: Guardar Datos Locales Offline",
+            "PRG-S4-M2-T4: App de Pedidos o Inventario"
+          ]
+        },
+        {
+          "numero": 18,
+          "localNum": 3,
+          "semestre": 4,
+          "titulo": "Pruebas y Calidad",
+          "label": "Módulo 18: Pruebas y Calidad",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1CLyi4CE-KaY-q0IzMJdyd2U3EYYmEQM4",
+          "temas": [
+            "PRG-S4-M3-T1: Pruebas Unitarias y Manuales",
+            "PRG-S4-M3-T2: Depuración en Web y Móvil",
+            "PRG-S4-M3-T3: Optimización y Accesibilidad",
+            "PRG-S4-M3-T4: Control de Versiones en Equipo"
+          ]
+        },
+        {
+          "numero": 19,
+          "localNum": 4,
+          "semestre": 4,
+          "titulo": "Despliegue y DevOps",
+          "label": "Módulo 19: Despliegue y DevOps",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1CtHnsvk_4Mej2EIN2jAoyJeeie01SNcP",
+          "temas": [
+            "PRG-S4-M4-T1: Dominios, HTTPS y Hosting Cloud",
+            "PRG-S4-M4-T2: Automatizar Despliegues (Actions)",
+            "PRG-S4-M4-T3: Monitoreo Básico y Logs",
+            "PRG-S4-M4-T4: Publicar APK / Web en Vivo"
+          ]
+        },
+        {
+          "numero": 20,
+          "localNum": 5,
+          "semestre": 4,
+          "titulo": "Freelance y Egreso",
+          "label": "Módulo 20: Freelance y Egreso",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1o0TzxwSRBEQdXSPsRSanOZOf-0AwSY3K",
+          "temas": [
+            "PRG-S4-M5-T1: Presupuestar Webs y Apps (Bs.)",
+            "PRG-S4-M5-T2: Portafolio en GitHub con Demos",
+            "PRG-S4-M5-T3: Contrato, Entrega y Mantenimiento",
+            "PRG-S4-M5-T4: Proyecto Final y Defensa (100 pts)"
+          ]
+        }
+      ]
+    }
+  ]
+}
